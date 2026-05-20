@@ -1,0 +1,18 @@
+//下記のチュートリアルを実施したもの
+https://zenn.dev/urakawa_jinsei/articles/e5ba6eea41f96b
+
+
+
+curl http://localhost:8080/albums --include --header "Content-Type: application/json" --request "POST" --data '{"id": "4","title": "The Modern Sound of Betty Carter","artist": "Betty Carter","price": 49.99}'
+curl http://localhost:8080/albums/2
+curl http://localhost:8080/albums/10
+
+//powerShell
+PowerShellの curl は、実は本物のcurlではなく、別物（Invoke-WebRequest の別名）にすり替わっている
+
+シングルクォーテーションで囲んでも、中のダブルクォーテーションが外されて送信されてしまう
+
+[解決方法]
+回避して、Git BashからLinuxと同じようにcurlを使う。
+
+
